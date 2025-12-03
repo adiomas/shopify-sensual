@@ -1,0 +1,249 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-faqs-page",
+      "blocks": {
+        "15d9d2f4-1bdd-49c8-9a99-58246020f05c": {
+          "type": "paragraph",
+          "settings": {
+            "title": "General",
+            "question_1": "Do you have a physical store or showroom?",
+            "answer_1": "<p>We are primarily an online brand. All orders are placed through our website, and we ship worldwide. If you’re in Zagreb and would like to see samples or pick up your order in person, please reach out to us at <a href=\"mailto:%20info@sensualstyleco.com\"> info@sensualstyleco.com</a>\n to discuss possible arrangements.</p>",
+            "question_2": "How can I contact you if I have questions or need help?",
+            "answer_2": "You can reach us by email at <a href=\"mailto:%20info@sensualstyleco.com\"> info@sensualstyleco.com</a> or via our <b>Contact Page</b>. We aim to respond within <b>2</b> business days.",
+            "question_3": "Do you accept urgent or rush orders?",
+            "answer_3": "If you need your dancewear quickly, please email us at <a href=\"mailto:%20info@sensualstyleco.com\"> info@sensualstyleco.com</a> before placing your order. Depending on our production schedule, we may be able to expedite your order for an additional fee.",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "paragraph_j4jyaW": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Shipping & Delivery",
+            "question_1": "Do you ship worldwide?",
+            "answer_1": "Yes, we ship from our facility in Zagreb, Croatia, to customers all around the globe.",
+            "question_2": "How long does it take to receive my order?",
+            "answer_2": "<p>\n  Since each piece is handmade, please allow <strong>5-7 business days</strong> for production. \n  Once shipped, delivery times vary depending on your location:\n</p>\n\n<ul>\n  <li>Within Europe: approximately <strong>5-7</strong> business days</li>\n  <li>Outside Europe: approximately <strong>10-15</strong> business days</li>\n</ul>",
+            "question_3": "Will I have to pay customs or import fees?",
+            "answer_3": "If you live outside the European Union, your order may be subject to customs duties or import taxes upon arrival. These charges are your responsibility. Please check with your local customs office for more information.",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "paragraph_aHMAkq": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Payment & Orders",
+            "question_1": "What payment methods do you accept?",
+            "answer_1": "We accept credit and debit cards (Visa, Mastercard, Maestro, and American Express) as well as Apple Pay.\nAll payments are processed securely at checkout.",
+            "question_2": "Can I pay by credit card or PayPal?",
+            "answer_2": "Yes — we still accept bank transfers (virman) if you prefer. After placing your order, you’ll receive an email with our bank details and instructions on how to complete the payment.\n(We currently don’t support PayPal.)",
+            "question_3": "What if I need to cancel my order?",
+            "answer_3": "If you need to cancel, please contact us at <a href=\"mailto:%20info@sensualstyleco.com\"> info@sensualstyleco.com</a> as soon as possible. If production has not yet begun, we can usually accommodate a cancellation. If production has already started, certain fees may apply.",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "paragraph_VyrfML": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Sizing & Customization",
+            "question_1": "How do I figure out my size?",
+            "answer_1": "Each product page includes a detailed Size Chart to help you find your perfect fit.\nWe also recommend checking the fit notes in the product description for additional guidance — and if you’re still unsure, feel free to contact us for personalized sizing advice.",
+            "question_2": "Can I customize my dancewear?",
+            "answer_2": "Absolutely! Our dancewear is handmade, so we can often accommodate changes in length, color, or design details. Please contact us before or immediately after placing your order to confirm availability and pricing (if applicable).",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "f4d12560-a07c-4bd4-a934-2a8eddeaccc9": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Return & Exhanges",
+            "question_1": "What if my dancewear doesn’t fit when it arrives?",
+            "answer_1": "We offer a <b>30-day return policy</b> for standard sizes. Items must be unworn and in their original condition. Custom or personalized orders are generally non-returnable unless they are defective.",
+            "question_2": "How do I return an item?",
+            "answer_2": "Email us at <a href=\"mailto:%20info@sensualstyleco.com\"> info@sensualstyleco.com</a> with your order details and reason for return. We’ll provide instructions on shipping the item back. Once we receive and inspect it, we’ll process your refund or exchange (if applicable).",
+            "question_3": "Who covers return shipping costs?",
+            "answer_3": "Customers are typically responsible for return shipping costs unless the item is defective or we made an error with your order. In that case, we’ll cover the return shipping or provide another suitable solution.",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "paragraph_Lmc6KG": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Gift Cards",
+            "question_1": "How do I purchase a Gift Card?",
+            "answer_1": "Select your desired amount, enter the recipient’s email, add a personal message, and complete your purchase.",
+            "question_2": "Can I send the Gift Card to someone else?",
+            "answer_2": "Yes! You can choose to send it directly to the recipient’s email or to yourself for later gifting.",
+            "question_3": "How is the Gift Card delivered?",
+            "answer_3": "It’s sent instantly via email.",
+            "question_4": "Do Gift Cards expire?",
+            "answer_4": "No, our Gift Cards never expire.",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "paragraph_M8wAJX": {
+          "type": "paragraph",
+          "settings": {
+            "title": "Product Care & Materials",
+            "question_1": "How do I care for my dancewear?",
+            "answer_1": "We recommend <b>hand washing</b> in cold water with mild detergent and laying flat to dry. This helps preserve both the color and elasticity of the fabric over time.",
+            "question_2": "What materials do you use?",
+            "answer_2": "We choose high-quality, dance-friendly fabrics that offer comfort, stretch, and durability. Wherever possible, we aim to use eco-friendly materials in line with our commitment to sustainability.",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        }
+      },
+      "block_order": [
+        "15d9d2f4-1bdd-49c8-9a99-58246020f05c",
+        "paragraph_j4jyaW",
+        "paragraph_aHMAkq",
+        "paragraph_VyrfML",
+        "f4d12560-a07c-4bd4-a934-2a8eddeaccc9",
+        "paragraph_Lmc6KG",
+        "paragraph_M8wAJX"
+      ],
+      "settings": {
+        "container": "1170",
+        "padding_full_width": 0,
+        "show_breadcrumb": true,
+        "breadcrumb_alignment": "left",
+        "breadcrumb_bg": "",
+        "breadcrumb_gradient": "",
+        "breadcrumb_bg_mb": "#f6f6f6",
+        "breadcrumb_gradient_mb": "",
+        "show_page_title": true,
+        "page_title_alignment": "left",
+        "show_faqs_filter": true,
+        "faqs_text": "",
+        "faqs_message_heading": "",
+        "faqs_message_text": "",
+        "message_method_link_1": "https://facebook.com",
+        "message_method_text_1": "Message Us",
+        "message_method_link_2": "https://gmail.com",
+        "message_method_text_2": "Contact Us",
+        "contact_content_text": "Unable to find satisfactory answers ?",
+        "contact_text": "Contact us",
+        "contact_link": "shopify://pages/contact",
+        "contact_color": "#ffffff",
+        "contact_color_border": "#2e2e2e",
+        "contact_color_bg": "#2e2e2e",
+        "contact_color_bg_gradient": "",
+        "contact_color_hover": "#2e2e2e",
+        "contact_color_border_hover": "#2e2e2e",
+        "contact_color_bg_hover": "#ffffff",
+        "contact_color_bg_gradient_hover": "",
+        "mg_top_desktop": 0,
+        "mg_top_tablet": 0,
+        "mg_top_mobile": 0,
+        "mg_bottom_desktop": 0,
+        "mg_bottom_tablet": 0,
+        "mg_bottom_mobile": 0
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

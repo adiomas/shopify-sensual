@@ -1,0 +1,473 @@
+{% comment %}
+  Fabrics Advanced Section with Tabs + Responsive Slider
+  - Transparent header (but editable bg + text color)
+  - Default section width (container)
+  - Full control: title size, description size, tab size, active tab color
+  - Responsive grid: up to 4 imgs on desktop, 3 on tablet, 2 on small, 1 on mobile
+  - Slider arrows + swipe support
+{% endcomment %}
+
+<div class="fabrics-section" style="background: {{ section.settings.bg_color }};">
+  <div class="container">
+    <header class="fabrics-header" style="background: {{ section.settings.header_bg }}; color: {{ section.settings.header_text_color }};">
+      <h2 style="font-size: {{ section.settings.title_size }}px; color: {{ section.settings.header_text_color }};">{{ section.settings.title }}</h2>
+      <p style="font-size: {{ section.settings.description_size }}px; color: {{ section.settings.header_text_color }};">{{ section.settings.subtitle }}</p>
+    </header>
+
+    {% if section.blocks.size > 0 %}
+      <nav class="tabs">
+        {% for block in section.blocks %}
+          <button class="tab-link{% if forloop.first %} active{% endif %}" data-tab="fabric-{{ block.id }}" style="font-size: {{ section.settings.tab_size }}px; color: {{ section.settings.tab_text_color }};" >
+            {{ block.settings.tab_title }}
+          </button>
+        {% endfor %}
+      </nav>
+
+      {% for block in section.blocks %}
+        <section id="fabric-{{ block.id }}" class="tab-content{% if forloop.first %} active{% endif %}">
+          <div class="fabric-text" style="font-size: {{ section.settings.block_text_size }}px; color: {{ section.settings.block_text_color }}; text-align: {{ block.settings.text_alignment | default: 'center' }};">
+            {{ block.settings.custom_text }}
+          </div>
+
+          <div class="fabric-slider-wrapper">
+            <button class="slider-button prev" aria-label="Previous">&#10094;</button>
+            <div class="fabric-slider">
+              {% comment %} Display images in position order {% endcomment %}
+              {% for target_position in (1..15) %}
+                {% for i in (1..15) %}
+                  {% assign img_key = "image_" | append: i %}
+                  {% assign pos_key = "image_" | append: i | append: "_position" %}
+                  {% assign img = block.settings[img_key] %}
+                  {% assign pos = block.settings[pos_key] | default: i %}
+                  {% if img != blank and pos == target_position %}
+                    <div class="slide">
+                      {{ img | image_url: width: 800 | image_tag: alt: block.settings.tab_title, class: 'fabric-img' }}
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              {% endfor %}
+            </div>
+            <button class="slider-button next" aria-label="Next">&#10095;</button>
+          </div>
+        </section>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
+
+<style>
+  .fabrics-section { 
+    padding: {{ section.settings.desktop_padding_top | default: 40 }}px 0 {{ section.settings.desktop_padding_bottom | default: 40 }}px 0; 
+  }
+  
+  /* Tablet padding */
+  @media (max-width: 1024px) and (min-width: 769px) { 
+    .fabrics-section { 
+      padding: {{ section.settings.tablet_padding_top | default: 30 }}px 0 {{ section.settings.tablet_padding_bottom | default: 30 }}px 0; 
+    }
+  }
+  
+  /* Mobile padding */
+  @media (max-width: 768px) { 
+    .fabrics-section { 
+      padding: {{ section.settings.mobile_padding_top | default: 20 }}px 0 {{ section.settings.mobile_padding_bottom | default: 20 }}px 0; 
+    }
+  }
+  .fabrics-header { text-align: center; padding: 20px 0; background: transparent; }
+  .tabs { 
+    display: flex; 
+    justify-content: center; 
+    margin-bottom: 20px; 
+    gap: 1rem; 
+    flex-wrap: wrap; 
+  }
+  
+  /* Mobile tabs - horizontal scroll */
+  @media (max-width: 768px) { 
+    .tabs { 
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none; /* Internet Explorer 10+ */
+      padding: 0 20px; /* Add side padding for better UX */
+      margin-left: -20px;
+      margin-right: -20px;
+    }
+    
+    .tabs::-webkit-scrollbar {
+      display: none; /* Safari and Chrome */
+    }
+    
+    .tabs button {
+      flex-shrink: 0; /* Prevent buttons from shrinking */
+      white-space: nowrap; /* Keep text in one line */
+    }
+  }
+  .tabs button { background: none; border: none; cursor: pointer; padding: 10px 20px; border-bottom: 2px solid transparent; transition: 0.3s; }
+  .tabs button.active { border-color: {{ section.settings.active_tab_color }}; color: {{ section.settings.active_tab_color }}; }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+  .fabric-text { margin-bottom: 20px; text-align: center; }
+
+  .fabric-slider-wrapper { 
+    position: relative; 
+    overflow: hidden;
+    border-radius: 8px;
+  }
+  
+  .fabric-slider { 
+    display: flex;
+    transition: transform 0.3s ease;
+    gap: 1rem;
+  }
+  
+  .fabric-slider.centered { 
+    justify-content: center;
+  }
+  
+  .slide {
+    flex: 0 0 auto;
+  }
+  
+  .fabric-img { 
+    width: 100%; 
+    height: 300px;
+    border-radius: 8px; 
+    object-fit: cover; 
+    display: block;
+  }
+
+  .slider-button { 
+    position: absolute; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    background: rgba(0,0,0,0.7); 
+    color: #fff; 
+    border: none; 
+    cursor: pointer; 
+    padding: 12px; 
+    border-radius: 50%; 
+    z-index: 2;
+    font-size: 18px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+  }
+  
+  .slider-button:hover {
+    background: rgba(0,0,0,0.9);
+  }
+  
+  .slider-button.prev { left: 10px; }
+  .slider-button.next { right: 10px; }
+
+  /* Desktop: 4 columns */
+  @media (min-width: 1025px) { 
+    .slide { width: calc(25% - 0.75rem); }
+  }
+  
+  /* Tablet: 3 columns */
+  @media (max-width: 1024px) and (min-width: 769px) { 
+    .slide { width: calc(33.333% - 0.67rem); }
+  }
+  
+  /* Small tablet: 2 columns */
+  @media (max-width: 768px) and (min-width: 481px) { 
+    .slide { width: calc(50% - 0.5rem); }
+  }
+  
+  /* Mobile: 1 column, no scrollbar */
+  @media (max-width: 480px) { 
+    .fabric-slider-wrapper {
+      overflow: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    
+    .fabric-slider { 
+      gap: 0;
+      -ms-overflow-style: none;  /* Internet Explorer 10+ */
+      scrollbar-width: none;  /* Firefox */
+    }
+    
+    .fabric-slider::-webkit-scrollbar { 
+      display: none;  /* Safari and Chrome */
+    }
+    
+    .slide { 
+      width: 100%; 
+      flex: 0 0 100%;
+    }
+    
+    .slider-button.prev { left: 5px; }
+    .slider-button.next { right: 5px; }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function(){
+    const tabs = document.querySelectorAll('.tab-link');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.tab).classList.add('active');
+        
+        // Auto-scroll to active tab on mobile
+        if (window.innerWidth <= 768) {
+          const tabsContainer = tab.parentElement;
+          const tabRect = tab.getBoundingClientRect();
+          const containerRect = tabsContainer.getBoundingClientRect();
+          const scrollLeft = tab.offsetLeft - (containerRect.width / 2) + (tab.offsetWidth / 2);
+          
+          tabsContainer.scrollTo({
+            left: scrollLeft,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    document.querySelectorAll('.fabric-slider-wrapper').forEach(wrapper => {
+      const slider = wrapper.querySelector('.fabric-slider');
+      const slides = wrapper.querySelectorAll('.slide');
+      const prevBtn = wrapper.querySelector('.prev');
+      const nextBtn = wrapper.querySelector('.next');
+      
+      let currentIndex = 0;
+      let slidesToShow = getSlidesToShow();
+      let startX = 0;
+      let currentX = 0;
+      let isDragging = false;
+
+      function getSlidesToShow() {
+        if (window.innerWidth <= 480) return 1;
+        if (window.innerWidth <= 768) return 2;
+        if (window.innerWidth <= 1024) return 3;
+        return 4;
+      }
+
+      function updateSlider() {
+        const slideWidth = slides[0] ? slides[0].offsetWidth : 0;
+        const gap = window.innerWidth <= 480 ? 0 : 16; // 1rem = 16px
+        const translateX = -(currentIndex * (slideWidth + gap));
+        
+        // Check if we need to center images (fewer images than columns)
+        const shouldCenter = slides.length <= slidesToShow;
+        
+        if (shouldCenter) {
+          slider.classList.add('centered');
+          slider.style.transform = 'translateX(0)';
+          // Hide navigation buttons when centered
+          prevBtn.style.display = 'none';
+          nextBtn.style.display = 'none';
+        } else {
+          slider.classList.remove('centered');
+          slider.style.transform = `translateX(${translateX}px)`;
+          // Update button visibility
+          prevBtn.style.display = currentIndex === 0 ? 'none' : 'flex';
+          nextBtn.style.display = currentIndex >= slides.length - slidesToShow ? 'none' : 'flex';
+        }
+        
+        // Update cursor based on centering state
+        slider.style.cursor = shouldCenter ? 'default' : 'grab';
+      }
+
+      function goToSlide(index) {
+        currentIndex = Math.max(0, Math.min(index, slides.length - slidesToShow));
+        updateSlider();
+      }
+
+      // Button events
+      prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
+      nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+
+      // Touch events for swipe
+      slider.addEventListener('touchstart', (e) => {
+        // Don't allow swipe if images are centered
+        if (slides.length <= slidesToShow) return;
+        
+        startX = e.touches[0].clientX;
+        isDragging = true;
+        slider.style.transition = 'none';
+      });
+
+      slider.addEventListener('touchmove', (e) => {
+        if (!isDragging) return;
+        e.preventDefault();
+        currentX = e.touches[0].clientX;
+        const diffX = startX - currentX;
+        const slideWidth = slides[0] ? slides[0].offsetWidth : 0;
+        const gap = window.innerWidth <= 480 ? 0 : 16;
+        const currentTranslateX = -(currentIndex * (slideWidth + gap));
+        slider.style.transform = `translateX(${currentTranslateX - diffX}px)`;
+      });
+
+      slider.addEventListener('touchend', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        slider.style.transition = 'transform 0.3s ease';
+        
+        const diffX = startX - currentX;
+        const threshold = 50;
+
+        if (Math.abs(diffX) > threshold) {
+          if (diffX > 0 && currentIndex < slides.length - slidesToShow) {
+            goToSlide(currentIndex + 1);
+          } else if (diffX < 0 && currentIndex > 0) {
+            goToSlide(currentIndex - 1);
+          } else {
+            updateSlider();
+          }
+        } else {
+          updateSlider();
+        }
+      });
+
+      // Mouse events for desktop drag (optional)
+      slider.addEventListener('mousedown', (e) => {
+        // Don't allow drag if images are centered
+        if (slides.length <= slidesToShow) return;
+        
+        startX = e.clientX;
+        isDragging = true;
+        slider.style.transition = 'none';
+        slider.style.cursor = 'grabbing';
+      });
+
+      slider.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        e.preventDefault();
+        currentX = e.clientX;
+        const diffX = startX - currentX;
+        const slideWidth = slides[0] ? slides[0].offsetWidth : 0;
+        const gap = window.innerWidth <= 480 ? 0 : 16;
+        const currentTranslateX = -(currentIndex * (slideWidth + gap));
+        slider.style.transform = `translateX(${currentTranslateX - diffX}px)`;
+      });
+
+      slider.addEventListener('mouseup', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        slider.style.transition = 'transform 0.3s ease';
+        
+        const diffX = startX - currentX;
+        const threshold = 50;
+
+        if (Math.abs(diffX) > threshold) {
+          if (diffX > 0 && currentIndex < slides.length - slidesToShow) {
+            goToSlide(currentIndex + 1);
+          } else if (diffX < 0 && currentIndex > 0) {
+            goToSlide(currentIndex - 1);
+          } else {
+            updateSlider();
+          }
+        } else {
+          updateSlider();
+        }
+      });
+
+      slider.addEventListener('mouseleave', (e) => {
+        if (isDragging) {
+          isDragging = false;
+          slider.style.transition = 'transform 0.3s ease';
+          updateSlider();
+        }
+      });
+
+      // Window resize
+      window.addEventListener('resize', () => {
+        slidesToShow = getSlidesToShow();
+        currentIndex = Math.min(currentIndex, slides.length - slidesToShow);
+        updateSlider();
+      });
+
+      // Initial setup
+      updateSlider();
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Fabrics Tabs + Slider",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "Fabrics" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle", "default": "Composition & Care" },
+    { "type": "color", "id": "bg_color", "label": "Background Color", "default": "transparent" },
+    { "type": "color", "id": "header_bg", "label": "Header Background", "default": "transparent" },
+    { "type": "color", "id": "header_text_color", "label": "Header Text Color", "default": "#000" },
+    { "type": "range", "id": "title_size", "label": "Title Font Size", "min": 12, "max": 60, "step": 1, "default": 28 },
+    { "type": "range", "id": "description_size", "label": "Description Font Size", "min": 10, "max": 40, "step": 1, "default": 16 },
+    { "type": "range", "id": "tab_size", "label": "Tab Font Size", "min": 10, "max": 30, "step": 1, "default": 14 },
+    { "type": "color", "id": "tab_text_color", "label": "Tab Text Color", "default": "#000" },
+    { "type": "color", "id": "active_tab_color", "label": "Active Tab Color", "default": "#ff3c88" },
+    { "type": "range", "id": "block_text_size", "label": "Block Text Size", "min": 10, "max": 40, "step": 1, "default": 14 },
+    { "type": "color", "id": "block_text_color", "label": "Block Text Color", "default": "#000" },
+    { "type": "header", "content": "Section Spacing" },
+    { "type": "range", "id": "desktop_padding_top", "label": "Desktop Padding Top", "min": 0, "max": 100, "step": 5, "default": 40 },
+    { "type": "range", "id": "desktop_padding_bottom", "label": "Desktop Padding Bottom", "min": 0, "max": 100, "step": 5, "default": 40 },
+    { "type": "range", "id": "tablet_padding_top", "label": "Tablet Padding Top", "min": 0, "max": 100, "step": 5, "default": 30 },
+    { "type": "range", "id": "tablet_padding_bottom", "label": "Tablet Padding Bottom", "min": 0, "max": 100, "step": 5, "default": 30 },
+    { "type": "range", "id": "mobile_padding_top", "label": "Mobile Padding Top", "min": 0, "max": 100, "step": 5, "default": 20 },
+    { "type": "range", "id": "mobile_padding_bottom", "label": "Mobile Padding Bottom", "min": 0, "max": 100, "step": 5, "default": 20 }
+  ],
+  "blocks": [
+    {
+      "type": "fabric",
+      "name": "Fabric Tab",
+      "settings": [
+        { "type": "text", "id": "tab_title", "label": "Tab Title" },
+        { "type": "html", "id": "custom_text", "label": "Custom Text (HTML allowed)" },
+        { "type": "select", "id": "text_alignment", "label": "Text Alignment", "options": [
+          { "value": "left", "label": "Left" },
+          { "value": "center", "label": "Center" },
+          { "value": "right", "label": "Right" }
+        ], "default": "center" },
+        { "type": "image_picker", "id": "image_1", "label": "Image 1" },
+        { "type": "range", "id": "image_1_position", "label": "Image 1 Position", "min": 1, "max": 15, "step": 1, "default": 1 },
+        { "type": "image_picker", "id": "image_2", "label": "Image 2" },
+        { "type": "range", "id": "image_2_position", "label": "Image 2 Position", "min": 1, "max": 15, "step": 1, "default": 2 },
+        { "type": "image_picker", "id": "image_3", "label": "Image 3" },
+        { "type": "range", "id": "image_3_position", "label": "Image 3 Position", "min": 1, "max": 15, "step": 1, "default": 3 },
+        { "type": "image_picker", "id": "image_4", "label": "Image 4" },
+        { "type": "range", "id": "image_4_position", "label": "Image 4 Position", "min": 1, "max": 15, "step": 1, "default": 4 },
+        { "type": "image_picker", "id": "image_5", "label": "Image 5" },
+        { "type": "range", "id": "image_5_position", "label": "Image 5 Position", "min": 1, "max": 15, "step": 1, "default": 5 },
+        { "type": "image_picker", "id": "image_6", "label": "Image 6" },
+        { "type": "range", "id": "image_6_position", "label": "Image 6 Position", "min": 1, "max": 15, "step": 1, "default": 6 },
+        { "type": "image_picker", "id": "image_7", "label": "Image 7" },
+        { "type": "range", "id": "image_7_position", "label": "Image 7 Position", "min": 1, "max": 15, "step": 1, "default": 7 },
+        { "type": "image_picker", "id": "image_8", "label": "Image 8" },
+        { "type": "range", "id": "image_8_position", "label": "Image 8 Position", "min": 1, "max": 15, "step": 1, "default": 8 },
+        { "type": "image_picker", "id": "image_9", "label": "Image 9" },
+        { "type": "range", "id": "image_9_position", "label": "Image 9 Position", "min": 1, "max": 15, "step": 1, "default": 9 },
+        { "type": "image_picker", "id": "image_10", "label": "Image 10" },
+        { "type": "range", "id": "image_10_position", "label": "Image 10 Position", "min": 1, "max": 15, "step": 1, "default": 10 },
+        { "type": "image_picker", "id": "image_11", "label": "Image 11" },
+        { "type": "range", "id": "image_11_position", "label": "Image 11 Position", "min": 1, "max": 15, "step": 1, "default": 11 },
+        { "type": "image_picker", "id": "image_12", "label": "Image 12" },
+        { "type": "range", "id": "image_12_position", "label": "Image 12 Position", "min": 1, "max": 15, "step": 1, "default": 12 },
+        { "type": "image_picker", "id": "image_13", "label": "Image 13" },
+        { "type": "range", "id": "image_13_position", "label": "Image 13 Position", "min": 1, "max": 15, "step": 1, "default": 13 },
+        { "type": "image_picker", "id": "image_14", "label": "Image 14" },
+        { "type": "range", "id": "image_14_position", "label": "Image 14 Position", "min": 1, "max": 15, "step": 1, "default": 14 },
+        { "type": "image_picker", "id": "image_15", "label": "Image 15" },
+        { "type": "range", "id": "image_15_position", "label": "Image 15 Position", "min": 1, "max": 15, "step": 1, "default": 15 }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    { "name": "Fabrics Tabs + Slider", "category": "Custom" }
+  ]
+}
+{% endschema %}

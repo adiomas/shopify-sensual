@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-cart",
+      "blocks": {
+        "box_now_hidden": {
+          "type": "shopify://apps/box-now-croatia/blocks/shipping_options/f4500720-e724-4181-8573-7d15b8609a92",
+          "settings": {
+            "prepend_to_div": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_now_hidden"
+      ],
+      "settings": {
+        "container": "1770",
+        "side_padding_full_width": 0,
+        "show_breadcrumb": true,
+        "breadcrumb_color": "#999999",
+        "breadcrumb_alignment": "left",
+        "show_page_title": true,
+        "page_title_color": "#232323",
+        "page_title_alignment": "left",
+        "enable_sticky_button_checkout_mb": true,
+        "enable_dropdown": true,
+        "show_vendor": true,
+        "image_ratio": "portrait",
+        "portrait_aspect_ratio": 133,
+        "show_cart_countdown": false,
+        "cart_countdown_time": 40,
+        "cart_countdown_text_item": "Please, hurry! Someone has placed an order on one of the items you have in the cart. We'll keep it for you for",
+        "cart_countdown_text_empty_1": "Please, hurry! The",
+        "cart_countdown_text_empty_2": "product is being sold at a shocking promotional price. We'll keep it for you for",
+        "cart_countdown_product": "",
+        "show_trust_image": true,
+        "continue_button_action": "1",
+        "custom_button_link": "shopify://collections",
+        "mg_top_desktop": 0,
+        "mg_top_tablet": 0,
+        "mg_top_mobile": 0,
+        "mg_bottom_desktop": 0,
+        "mg_bottom_tablet": 0,
+        "mg_bottom_mobile": 0
+      }
+    },
+    "176357828015bcb4fe": {
+      "type": "apps",
+      "blocks": {
+        "box_now_croatia_shipping_options_a8XNLV": {
+          "type": "shopify://apps/box-now-croatia/blocks/shipping_options/f4500720-e724-4181-8573-7d15b8609a92",
+          "settings": {
+            "prepend_to_div": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_now_croatia_shipping_options_a8XNLV"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "176357828015bcb4fe"
+  ]
+}
+
+

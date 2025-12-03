@@ -1,0 +1,416 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Dance more, pay less – <strong>FREE shipping</strong> in Croatia on orders over 135€!",
+            "btn_color": "#f84248",
+            "btn_border_color": "#ffffff",
+            "btn_bg_color": "#ffffff",
+            "btn_bg_color_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ],
+      "settings": {
+        "layout": "slider",
+        "enable_close": false,
+        "color_text": "#232323",
+        "bg_color_text": "#e8e8e8",
+        "bg_color_text_gradient": "",
+        "font_size_text": 12,
+        "font_style_text": "normal",
+        "font_weight_text": "400",
+        "arrow_active": false,
+        "content_max_width": 38,
+        "padding_top": 0,
+        "padding_top_tablet": 0,
+        "padding_top_mobile": 4,
+        "padding_bottom": 0,
+        "padding_bottom_tablet": 0,
+        "padding_bottom_mobile": 4
+      }
+    },
+    "deb8dcfc-6e5c-495d-ad01-12fa1389160b": {
+      "type": "header-navigation-hamburger",
+      "blocks": {
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-0": {
+          "type": "logo",
+          "settings": {
+            "logo_position": "always",
+            "logo": "shopify://shop_images/Asset_1Sensual.png",
+            "logo_width": 100,
+            "logo_width_fixed": 100,
+            "logo_text": "",
+            "logo_font_size": 20,
+            "logo_font_weight": "900",
+            "logo_text_transform": "uppercase",
+            "logo_color": "#2e2e2e"
+          }
+        },
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-1": {
+          "type": "main_menu",
+          "settings": {
+            "menu": "main-menu",
+            "menu_top_spacing": 27,
+            "menu_bottom_spacing": 27,
+            "grid_gap_menu_item": 20,
+            "alignment": "center",
+            "bg_mega_menu": "#ffffff",
+            "bg_mega_menu_gradient": "",
+            "lv_1_color": "#ffffff",
+            "lv_1_color_hover": "#ffffff",
+            "lv_2_color": "#232323",
+            "lv_2_color_hover": "#232323",
+            "lv_3_color": "#232323",
+            "lv_3_color_hover": "#232323",
+            "sale_item_1": "",
+            "sale_item_2": "",
+            "sale_item_3": "",
+            "sale_item_color": "#d12442",
+            "label_position": "main_menu",
+            "show_label_blink": true,
+            "new_label_1": "TOPS",
+            "new_label_2": "TOPS",
+            "new_label_3": "Home 21 - Yoga, Home 22 - Eyes Wears, Home 23 - Plant+ Garden, Home 24 - Bicycle, Mobile Sticky Toolbar",
+            "new_label_color": "#ffffff",
+            "new_label_bg": "#06bfe2",
+            "new_label_bg_gradient": "",
+            "sale_label_1": "Buy Ella",
+            "sale_label_2": "",
+            "sale_label_3": "",
+            "sale_label_color": "#ffffff",
+            "sale_label_bg": "#ef6454",
+            "sale_label_bg_gradient": "",
+            "hot_label_1": "Product",
+            "hot_label_2": "",
+            "hot_label_3": "Bundle - Upsell, Variant Image Grouped, Home 02 - Trendy Style, Home 04 - High Fashion, Home 06 - SuperMarket, Home 15 - Automotive 2, Home 09 - Pet Supplies, Different Mobile Menu, Custom Options, Variant Metafield, Notify Me (Out Of Stock), Color Comparison",
+            "hot_label_color": "#ffffff",
+            "hot_label_bg": "#ffbb49",
+            "hot_label_bg_gradient": ""
+          }
+        },
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-2": {
+          "type": "header_icons",
+          "settings": {
+            "icons_width": 24,
+            "icons_layout": "icon",
+            "icons_bold": "regular",
+            "show_search": true,
+            "search_icon": "1",
+            "search_dropdown": "default",
+            "use_search_input": false,
+            "search_input_style": "1",
+            "show_customer": true,
+            "customer_icon": "2",
+            "text_font_size": 16,
+            "show_wishlist": true,
+            "show_wishlist_number": true,
+            "wishlist_icon": "1",
+            "show_cart": true,
+            "show_cart_number": true,
+            "show_cart_number_position": false,
+            "cart_icon": "6",
+            "show_language_currency": false,
+            "language_currency_style": "style_1",
+            "lang_cur_icon": "1",
+            "show_search_sticky": true,
+            "show_customer_sticky": true,
+            "show_wishlist_sticky": true,
+            "show_cart_sticky": true,
+            "show_language_currency_sticky": false,
+            "header_icons_color": "#ffffff",
+            "header_icons_color_hover": "#000000",
+            "search_input_color": "#232323",
+            "search_input_bg": "#f0f0f0",
+            "search_input_border": "#000000",
+            "cart_count_bubble_color": "#ffffff",
+            "cart_count_bubble_bg": "#865c81",
+            "cart_count_bubble_bg_gradient": "",
+            "wishlist_color_item": "#ffffff",
+            "wishlist_bg_item": "#865c81"
+          }
+        },
+        "a95ae51a-e02d-42cd-8e35-232434188ac6": {
+          "type": "megamenu_style_2",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "item": "women",
+            "column": 3,
+            "show_banner_1": false,
+            "banner_url_1": "shopify://collections/congue",
+            "show_banner_2": false,
+            "banner_url_2": "shopify://collections/scarvero",
+            "show_banner_3": false,
+            "banner_url_3": "shopify://collections/nor-loremirus"
+          }
+        },
+        "f445a539-57b4-4c46-8bd1-43b584060d79": {
+          "type": "megamenu_style_3",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "mega_tyle": "style1",
+            "item": "women",
+            "column": 5,
+            "show_banner_1": false,
+            "banner_1": "shopify://shop_images/reina5.png",
+            "banner_url_1": "shopify://collections/tops",
+            "show_banner_2": false,
+            "banner_2": "shopify://shop_images/cielo.png",
+            "banner_url_2": "shopify://collections/congue",
+            "show_banner_3": false,
+            "banner_3": "shopify://shop_images/abrazo_edited.jpg",
+            "banner_url_3": "shopify://collections/metropolis",
+            "show_banner_4": false,
+            "banner_4": "shopify://shop_images/skirt_test.jpg",
+            "banner_url_4": "shopify://collections/suito",
+            "show_banner_5": false,
+            "banner_5": "shopify://shop_images/conexion-1_edited.jpg",
+            "banner_url_5": "shopify://collections/nor-loremirus"
+          }
+        },
+        "ff26650f-5255-4f55-bc62-43d09087e0c0": {
+          "type": "megamenu_style_1",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "item": "women",
+            "column": 2,
+            "show_banner_1": false,
+            "banner_url_1": "",
+            "show_product": false,
+            "product_title": "Featured Products",
+            "product_collection": ""
+          }
+        },
+        "megamenu_style_4_jE9x93": {
+          "type": "megamenu_style_4",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "item": "women",
+            "column": 5,
+            "menu_text_left": "",
+            "menu_text_left_sale": "",
+            "show_banner_1": false,
+            "banner_url_1": "",
+            "show_banner_2": false,
+            "banner_url_2": "",
+            "show_az_brand": false,
+            "az_brand_title": "All Brands A-Z",
+            "az_brand_link_text": "See All Brands",
+            "az_brand_url": "",
+            "bg_mega_menu_bottom": "#f8f8f8",
+            "az_brand_link_text_color": "#000000"
+          }
+        },
+        "megamenu_style_5_ed7n6c": {
+          "type": "megamenu_style_5",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "mega_tyle": "style1",
+            "item": "women",
+            "column": 3,
+            "menu_text_left": "",
+            "menu_text_left_sale": "",
+            "show_banner_1": false,
+            "banner_url_1": "",
+            "product_limit": 4,
+            "show_product": false,
+            "product_title": "Featured Products",
+            "product_collection": "",
+            "bg_mega_menu_bottom": "#f8f8f8"
+          }
+        },
+        "megamenu_style_3_UUPdzV": {
+          "type": "megamenu_style_3",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "mega_tyle": "style1",
+            "item": "men",
+            "column": 5,
+            "show_banner_1": true,
+            "banner_1": "shopify://shop_images/Acento-T-shirt-front-_loose__edited.jpg",
+            "banner_url_1": "",
+            "show_banner_2": true,
+            "banner_2": "shopify://shop_images/Lienzo-T-shirt-back-_slim_black__edited.jpg",
+            "banner_url_2": "",
+            "show_banner_3": true,
+            "banner_3": "shopify://shop_images/conexion-1_edited.jpg",
+            "banner_url_3": "",
+            "show_banner_4": false,
+            "banner_url_4": "",
+            "show_banner_5": false,
+            "banner_url_5": ""
+          }
+        },
+        "49459ccc-e7bb-40e5-8544-bf7b8e3000b5": {
+          "type": "megamenu_style_1",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "item": "accessories",
+            "column": 2,
+            "show_banner_1": true,
+            "banner_1": "shopify://shop_images/95ea1acf04cc790f2453fedd5660ebc3.jpg",
+            "banner_url_1": "shopify://collections/blazero",
+            "show_product": true,
+            "product_title": "Featured Products",
+            "product_collection": "crop-top-sentimiento"
+          }
+        },
+        "megamenu_style_3_keNynf": {
+          "type": "megamenu_style_3",
+          "disabled": true,
+          "settings": {
+            "layout_block": "custom_width",
+            "header_custom_width_size": 1200,
+            "mega_tyle": "style1",
+            "item": "accessories",
+            "column": 5,
+            "show_banner_1": false,
+            "banner_url_1": "",
+            "show_banner_2": false,
+            "banner_url_2": "",
+            "show_banner_3": false,
+            "banner_url_3": "",
+            "show_banner_4": false,
+            "banner_url_4": "",
+            "show_banner_5": false,
+            "banner_url_5": ""
+          }
+        }
+      },
+      "block_order": [
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-0",
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-1",
+        "sections--14682829619277__deb8dcfc-6e5c-495d-ad01-12fa1389160b-16808376403fcfa6e6-2",
+        "a95ae51a-e02d-42cd-8e35-232434188ac6",
+        "f445a539-57b4-4c46-8bd1-43b584060d79",
+        "ff26650f-5255-4f55-bc62-43d09087e0c0",
+        "megamenu_style_4_jE9x93",
+        "megamenu_style_5_ed7n6c",
+        "megamenu_style_3_UUPdzV",
+        "49459ccc-e7bb-40e5-8544-bf7b8e3000b5",
+        "megamenu_style_3_keNynf"
+      ],
+      "settings": {
+        "container": "1770",
+        "padding_full_width": 0,
+        "header_layout_style": "style_1",
+        "header_navigation_bg": "#2e2e2e",
+        "header_navigation_bg_gradient": "",
+        "sticky_header_type": "always",
+        "sticky_header_width": "default",
+        "enable_transparent": false,
+        "transparent_color": "#ffffff",
+        "transparent_color_hover": "#000000",
+        "border_color": "#666d6d",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "header-mobile": {
+      "type": "header-mobile",
+      "blocks": {
+        "7de2266e-0cd4-4fda-9f09-06f75a17f944": {
+          "type": "menu",
+          "settings": {
+            "color": "#ffffff",
+            "menu_tab_bg": "#2e2e2e"
+          }
+        },
+        "163e2cb5-14f2-4af6-9ac3-77193c082f53": {
+          "type": "search",
+          "settings": {
+            "icon": "1",
+            "popup_action": false,
+            "color": "#ffffff"
+          }
+        },
+        "550fbd21-75fb-4051-9dee-77d91b5239f0": {
+          "type": "logo",
+          "settings": {
+            "logo_mobile": "shopify://shop_images/Asset_1Sensual.png",
+            "logo_width_mobile": 65,
+            "logo_text": "",
+            "logo_font_size": 20,
+            "logo_font_weight": "900",
+            "logo_text_transform": "uppercase",
+            "logo_color": "#232323",
+            "alignment": "center"
+          }
+        },
+        "20dae707-64c0-4ea3-a05e-561cae9836d8": {
+          "type": "customer",
+          "settings": {
+            "icon": "1",
+            "color": "#ffffff"
+          }
+        },
+        "633f9dae-3f65-4bda-9ca8-9d3e231aaf9d": {
+          "type": "cart",
+          "settings": {
+            "icon": "2",
+            "show_cart_count_bubble": true,
+            "color": "#ffffff",
+            "color_bubble": "#ffffff",
+            "bg_bubble": "#865c81"
+          }
+        }
+      },
+      "block_order": [
+        "7de2266e-0cd4-4fda-9f09-06f75a17f944",
+        "163e2cb5-14f2-4af6-9ac3-77193c082f53",
+        "550fbd21-75fb-4051-9dee-77d91b5239f0",
+        "20dae707-64c0-4ea3-a05e-561cae9836d8",
+        "633f9dae-3f65-4bda-9ca8-9d3e231aaf9d"
+      ],
+      "custom_css": [
+        "{}"
+      ],
+      "settings": {
+        "background": "#2e2e2e",
+        "gradient": "",
+        "sticky_header_type": "on_scroll",
+        "enable_transparent": false,
+        "transparent_color": "#ffffff",
+        "transparent_border_color": "",
+        "padding_top": 4,
+        "padding_bottom": 4
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "deb8dcfc-6e5c-495d-ad01-12fa1389160b",
+    "header-mobile"
+  ]
+}

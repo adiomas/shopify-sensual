@@ -1,0 +1,188 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "announcement_bar_DJmt6c": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_DjQFU4": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Welcome to our store</p>",
+            "btn_color": "#3c3c3c",
+            "btn_border_color": "#ffffff",
+            "btn_bg_color": "#ffffff",
+            "btn_bg_color_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_DjQFU4"
+      ],
+      "disabled": true,
+      "name": "t:sections.announcement-bar.name",
+      "settings": {
+        "layout": "slider",
+        "enable_close": true,
+        "color_text": "#3c3c3c",
+        "bg_color_text": "#ffe8e8",
+        "bg_color_text_gradient": "",
+        "font_size_text": 12,
+        "font_style_text": "normal",
+        "font_weight_text": "500",
+        "arrow_active": false,
+        "content_max_width": 38,
+        "padding_top": 0,
+        "padding_top_tablet": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom": 0,
+        "padding_bottom_tablet": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "main": {
+      "type": "main-portfolio-1-page",
+      "blocks": {
+        "85fad1b5-198d-4709-adda-0270dd4c017d": {
+          "type": "gallery",
+          "settings": {
+            "gallery_name": "Lycra",
+            "gallery_title": "Composition: 80% polyamide, 20% elastaneShrinkage: up to 1% in length and width",
+            "gallery_description": "Lycra is our primary fabric for women’s dancewear – smooth, stretchy and supportive. It provides excellent elasticity, a soft touch on the skin and keeps its shape even after intensive use.",
+            "gallery_text_color": "",
+            "gallery_content_background_color": "",
+            "thumbnail_action": "show_images",
+            "thumbnail_link": ""
+          }
+        },
+        "8e45179b-73f8-45a7-a1f8-4ad1f004a96f": {
+          "type": "gallery",
+          "settings": {
+            "gallery_name": "Stretch Tulle Mesh",
+            "gallery_title": "",
+            "gallery_description": "",
+            "gallery_text_color": "",
+            "gallery_content_background_color": "",
+            "thumbnail_action": "to_link",
+            "thumbnail_link": "shopify://collections"
+          }
+        },
+        "70e9a9eb-1215-4eda-b748-1f05804b7fd6": {
+          "type": "gallery",
+          "settings": {
+            "gallery_name": "Stretch Velvet",
+            "gallery_title": "",
+            "gallery_description": "",
+            "gallery_text_color": "",
+            "gallery_content_background_color": "",
+            "thumbnail_action": "show_images",
+            "thumbnail_link": ""
+          }
+        },
+        "6b8d9386-3e55-4d08-8281-1c8690d5ad8e": {
+          "type": "gallery",
+          "settings": {
+            "gallery_name": "Cotton Felpa",
+            "gallery_title": "",
+            "gallery_description": "",
+            "gallery_text_color": "#ffffff",
+            "gallery_content_background_color": "#232323",
+            "thumbnail_action": "to_link",
+            "thumbnail_link": "shopify://collections"
+          }
+        },
+        "17d45a42-2ab9-4659-ae22-c04cc177a4e4": {
+          "type": "gallery",
+          "settings": {
+            "gallery_name": "Cotton Jersey",
+            "gallery_title": "Habitasse Molateas",
+            "gallery_description": "Dosuere lobortis de scelerisque cosmopolis.",
+            "gallery_text_color": "#ffffff",
+            "gallery_content_background_color": "#232323",
+            "thumbnail_action": "show_images",
+            "thumbnail_link": ""
+          }
+        },
+        "ada974df-ff16-43b2-9681-3c5173765ea9": {
+          "type": "gallery",
+          "disabled": true,
+          "settings": {
+            "gallery_name": "Blazéro",
+            "gallery_title": "Ferment Loremous",
+            "gallery_description": "Dosuere lobortis de scelerisque cosmopolis.",
+            "gallery_text_color": "#ffffff",
+            "gallery_content_background_color": "#232323",
+            "thumbnail_action": "show_images",
+            "thumbnail_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "85fad1b5-198d-4709-adda-0270dd4c017d",
+        "8e45179b-73f8-45a7-a1f8-4ad1f004a96f",
+        "70e9a9eb-1215-4eda-b748-1f05804b7fd6",
+        "6b8d9386-3e55-4d08-8281-1c8690d5ad8e",
+        "17d45a42-2ab9-4659-ae22-c04cc177a4e4",
+        "ada974df-ff16-43b2-9681-3c5173765ea9"
+      ],
+      "settings": {
+        "header_container": "fullwidth",
+        "header_side_padding_full_width": 0,
+        "show_breadcrumb": true,
+        "breadcrumb_color": "#ffffff",
+        "breadcrumb_alignment": "center",
+        "show_page_title": true,
+        "page_title_color": "#ffffff",
+        "page_title_alignment": "center",
+        "header_bg_image_height": 270,
+        "enable_parallax": false,
+        "show_filter": true,
+        "menu_bar_background": "#fafafa",
+        "menu_bar_border": "#fafafa",
+        "menu_item_background": "",
+        "menu_item_text_color": "#3c3c3c",
+        "menu_item_background_color_h": "",
+        "menu_item_text_color_h": "#edcfc5",
+        "page_heading": "FABRICS",
+        "page_des": "At Sensual Style Co. we carefully select fabrics that guarantee comfort, flexibility and durability – perfect for dancers who need freedom of movement without compromising on style. Each fabric is tested for quality and comes with specific care instructions to help your pieces last longer.",
+        "page_des_width": 480,
+        "content_alignment": "center",
+        "filter_container": "1770",
+        "filter_side_padding_full_width": 0,
+        "item_per_row": "3",
+        "enabled_infinite_scrolling": true,
+        "gallery_limit": 12,
+        "icon_color": "#ffffff",
+        "icon_bg_color": "#232323",
+        "btn_text": "Show more",
+        "btn_text_color": "#232323",
+        "btn_bg": "#ffffff",
+        "btn_gradient": "",
+        "btn_border_color": "#727272",
+        "btn_text_color_hover": "#ffffff",
+        "btn_bg_hover": "#232323",
+        "btn_gradient_hover": "",
+        "btn_border_color_hover": "#232323",
+        "btn_max_width": 290,
+        "mg_top_desktop": 0,
+        "mg_top_tablet": 0,
+        "mg_top_mobile": 0,
+        "mg_bottom_desktop": 100,
+        "mg_bottom_tablet": 50,
+        "mg_bottom_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_DJmt6c",
+    "main"
+  ]
+}

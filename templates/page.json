@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "h1 {font-size: 30px; font-weight: 800; line-height: 1.2; /* malo smanji razmak za bolji izgled */ word-wrap: break-word; /* osigurava prelamanje riječi */ overflow-wrap: break-word; /* dodatna kompatibilnost */}",
+        " /* Za mobile uređaje (max širina 768px) */@media (max-width: 768px) {h1 {font-size: 28px; /* manji font za mobitel */ }}",
+        " /* Za još manje ekrane (npr. do 480px) */@media (max-width: 480px) {h1 {font-size: 22px; /* još manji font */ }}"
+      ],
+      "settings": {}
+    },
+    "custom_text_block_ELdTRG": {
+      "type": "custom-text-block",
+      "disabled": true,
+      "name": "t:sections.custom_text.presets.name",
+      "settings": {
+        "container": "container",
+        "padding_full_width": 0,
+        "brand_bg": "#ffffff",
+        "brand_bg_gradient": "",
+        "brand_title": "",
+        "color_title": "#232323",
+        "fontsize_title": 16,
+        "fontsize_title_mb": 16,
+        "brand_des": "<h2>Payment Methods</h2>\n  \n<p>To make your shopping experience as smooth as possible, we offer a variety of secure payment options. All transactions are processed through trusted providers and protected with industry-standard encryption to ensure your data is safe.</p>\n  \n<h3>Accepted Payment Options</h3>\n<ul>\n  <li>\n<strong>Credit & Debit Cards</strong> – Visa, Mastercard, American Express, Maestro</li>\n  <li>\n<strong>Digital Wallets</strong> – Apple Pay, Google Pay</li>\n  <li>\n<strong>Shop Pay</strong> – Faster checkout with saved details and order tracking</li>\n</ul>\n  \n<h3>Order Processing</h3>\n<p>Once your payment is confirmed, your order will be processed immediately. Please note that depending on your bank or payment provider, there may be slight variations in processing times.</p>\n  \n<h3>Need Help?</h3>\n<p>If you encounter any issues during checkout, feel free to <a href=\"https://sensualstyleco.com/pages/contact\" style=\"text-decoration: underline;\"><strong>Contact us</strong></a> and our support team will be happy to assist you.</p>",
+        "color_des": "#3c3c3c",
+        "fontsize_des": 16,
+        "title_align": "left",
+        "menu": "",
+        "grid_gap": 5,
+        "padding_vertical": 5,
+        "padding_hozi": 5,
+        "border_radius": 5,
+        "fontsize_tab": 16,
+        "color_tab": "#232323",
+        "border_color": "#f9ede1",
+        "bg_color_tab": "#f9ede1",
+        "bg_color_gradient_tab": "",
+        "color_active": "#232323",
+        "border_color_active": "#f9ede1",
+        "bg_color_active": "#f9ede1",
+        "bg_color_gradient_active": "",
+        "mg_top_desktop": 50,
+        "mg_top_tablet": 50,
+        "mg_top_mobile": 50,
+        "mg_bottom_desktop": 20,
+        "mg_bottom_tablet": 50,
+        "mg_bottom_mobile": 50
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_text_block_ELdTRG"
+  ]
+}

@@ -1,0 +1,142 @@
+{% comment %}
+  BOX NOW Croatia - Simple & Clean for Ella Theme
+{% endcomment %}
+
+{% assign free_shipping_threshold = 13500 %}
+{% assign cart_total = cart.total_price %}
+{% assign is_free_shipping = false %}
+
+{% if cart_total >= free_shipping_threshold %}
+  {% assign is_free_shipping = true %}
+{% endif %}
+
+<div class="boxnow-widget" data-cart-total="{{ cart_total }}" data-free-threshold="{{ free_shipping_threshold }}" data-is-croatia="{{ localization.country.iso_code }}">
+  
+  {% comment %} Only show for Croatia {% endcomment %}
+  {% if localization.country.iso_code == 'HR' %}
+    
+    {% comment %} Free Shipping Banner {% endcomment %}
+    {% if is_free_shipping %}
+      <div class="boxnow-banner boxnow-banner--free">
+        <span class="boxnow-banner__icon">✓</span>
+        <span class="boxnow-banner__text">Congratulations! You qualify for <strong>FREE DELIVERY</strong></span>
+      </div>
+    {% endif %}
+    
+    <div class="boxnow-options">
+      <h4 class="boxnow-options__title">Choose Delivery Method</h4>
+      
+      {% comment %} Standard Delivery Option {% endcomment %}
+      <label class="boxnow-option">
+        <input 
+          type="radio" 
+          name="shipping_method" 
+          value="standard" 
+          class="boxnow-option__radio"
+          data-requires-location="false"
+        >
+        <span class="boxnow-option__check"></span>
+        <span class="boxnow-option__content">
+          <span class="boxnow-option__name">
+            {% if is_free_shipping %}Free Delivery{% else %}Standard Delivery{% endif %}
+          </span>
+          <span class="boxnow-option__desc">To your home or office address</span>
+        </span>
+        <span class="boxnow-option__price">
+          {% if is_free_shipping %}
+            <strong>FREE</strong>
+          {% else %}
+            €6.00
+          {% endif %}
+        </span>
+      </label>
+      
+      {% comment %} BOX NOW Option {% endcomment %}
+      <label class="boxnow-option boxnow-option--boxnow">
+        <input 
+          type="radio" 
+          name="shipping_method" 
+          value="boxnow" 
+          class="boxnow-option__radio"
+          data-requires-location="true"
+        >
+        <span class="boxnow-option__check"></span>
+        <span class="boxnow-option__content">
+          <span class="boxnow-option__name">
+            BOX NOW Parcel Machine
+           
+          </span>
+          <span class="boxnow-option__desc">Pick up 24/7 from BOX NOW location</span>
+        </span>
+        <span class="boxnow-option__price">
+          {% if is_free_shipping %}
+            <strong>FREE</strong>
+          {% else %}
+            €2.99
+          {% endif %}
+        </span>
+      </label>
+      
+      {% comment %} BOX NOW Location Selector {% endcomment %}
+      <div class="boxnow-location" style="display: none;">
+        <div class="boxnow-location__inner">
+          <p class="boxnow-location__label">Enter your postal code to find BOX NOW locations:</p>
+          
+          <div class="boxnow-location__form">
+            <input type="hidden" id="address_country" name="address[country]" value="HR">
+            
+            <input 
+              type="text" 
+              id="address_zip" 
+              name="address[zip]" 
+              class="boxnow-location__input"
+              placeholder="e.g. 10000"
+              value="{% if customer %}{{ customer.default_address.zip }}{% endif %}"
+            >
+            <button type="button" class="button button-2 get-rates boxnow-location__button">
+              Select
+            </button>
+          </div>
+          
+          <div id="wrapper-response" style="display: none;"></div>
+          
+          <div class="boxnow-location__selected" style="display: none;">
+            <span class="boxnow-location__selected-icon">✓</span>
+            <span class="boxnow-location__selected-text">BOX NOW location selected</span>
+            <button type="button" class="boxnow-location__change">Change</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    {% comment %} Error Message - Hidden by default {% endcomment %}
+    <div class="boxnow-error" style="display: none !important;">
+      <span class="boxnow-error__icon">!</span>
+      <span class="boxnow-error__text">Please select a delivery method to continue</span>
+    </div>
+    
+  {% else %}
+    {% comment %} Non-Croatia customers {% endcomment %}
+    <div class="boxnow-info">
+      <p>BOX NOW delivery is only available for Croatia. Standard delivery options will be shown at checkout.</p>
+    </div>
+  {% endif %}
+  
+  {% comment %} Hidden Shipping Calculator for BOX NOW JS {% endcomment %}
+  <div id="shipping-calculator" style="display: none;">
+    <div class="field">
+      <label for="address_country_hidden">Country</label>
+      <select id="address_country_hidden" name="address[country]">
+        <option value="HR" selected>Croatia</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="address_zip_hidden">Postal Code</label>
+      <input type="text" id="address_zip_hidden" name="address[zip]" value="">
+    </div>
+    <button type="button" class="get-rates" style="display: none;">Get Rates</button>
+    <div id="wrapper-response"></div>
+  </div>
+  
+  <div id="boxnowmap"></div>
+</div>

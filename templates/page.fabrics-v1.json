@@ -1,0 +1,231 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [
+        "h1 {font-size: 40px; font-weight: 800; line-height: 1.2; /* malo smanji razmak za bolji izgled */ word-wrap: break-word; /* osigurava prelamanje riječi */ overflow-wrap: break-word; /* dodatna kompatibilnost */}",
+        " /* Za mobile uređaje (max širina 768px) */@media (max-width: 768px) {h1 {font-size: 28px; /* manji font za mobitel */ }}",
+        " /* Za još manje ekrane (npr. do 480px) */@media (max-width: 480px) {h1 {font-size: 22px; /* još manji font */ }}"
+      ],
+      "settings": {}
+    },
+    "fabriqs_page_binfJH": {
+      "type": "fabriqs-page",
+      "blocks": {
+        "fabric_Rxb49i": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "Lycra",
+            "custom_text": "<p><strong>Composition:</strong> 80% polyamide, 20% elastane<br>\n<strong>Shrinkage:</strong> up to 1% in length and width</p>\n\n<p>Lycra is our primary fabric for women’s dancewear – smooth, stretchy and supportive. It provides excellent elasticity, a soft touch on the skin and keeps its shape even after intensive use.</p>\n\n<p><strong>Care Instructions:</strong></p>\n<ul>\n  <li>Cold wash (max 30°C)</li>\n  <li>Do not bleach</li>\n  <li>Do not tumble dry</li>\n  <li>Iron on low if necessary</li>\n  <li>Avoid contact with sharp nails or jewelry to prevent pulls</li>\n</ul>",
+            "text_alignment": "left",
+            "image_1": "shopify://shop_images/leopard_27b11c5f-fc91-4058-a605-0d42b6f23640.png",
+            "image_1_position": 6,
+            "image_2": "shopify://shop_images/zebra.png",
+            "image_2_position": 2,
+            "image_3": "shopify://shop_images/handwriting.png",
+            "image_3_position": 3,
+            "image_4": "shopify://shop_images/camo.png",
+            "image_4_position": 5,
+            "image_5": "shopify://shop_images/floral.png",
+            "image_5_position": 5,
+            "image_6": "shopify://shop_images/gold.png",
+            "image_6_position": 7,
+            "image_7": "shopify://shop_images/silver.png",
+            "image_7_position": 4,
+            "image_8": "shopify://shop_images/colors.jpg",
+            "image_8_position": 1,
+            "image_9": "shopify://shop_images/lycra_blue.png",
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        },
+        "fabric_f87ndM": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "",
+            "custom_text": "",
+            "text_alignment": "center",
+            "image_1_position": 1,
+            "image_2_position": 2,
+            "image_3_position": 3,
+            "image_4_position": 4,
+            "image_5_position": 5,
+            "image_6_position": 6,
+            "image_7_position": 7,
+            "image_8_position": 8,
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        },
+        "fabric_HUMi7X": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "Stretch Tulle Mesh",
+            "custom_text": "<p><strong>Composition:</strong> 93% polyamide, 7% elastane<br>\n<strong>Shrinkage:</strong> up to 3% in length and width</p>\n\n<p>Lightweight and breathable, this sheer stretch mesh is used for elegant sheer sleeves and panel details. It gives a sensual look while allowing flexibility and airflow.</p>\n\n<p><strong>Care Instructions:</strong></p>\n<ul>\n  <li>Cold wash (max 30°C) in a laundry bag</li>\n  <li>Do not bleach</li>\n  <li>Do not tumble dry</li>\n  <li>Iron on low if needed</li>\n  <li>Handle gently, avoid sharp objects that may tear the mesh</li>\n</ul>",
+            "text_alignment": "left",
+            "image_1": "shopify://shop_images/brown_9d6e5cfe-711c-4179-a5dc-4bcac9b483b8.png",
+            "image_1_position": 1,
+            "image_2": "shopify://shop_images/blue_f827aadd-47f2-429d-9c3e-a53a36663789.png",
+            "image_2_position": 2,
+            "image_3": "shopify://shop_images/olive_green.png",
+            "image_3_position": 3,
+            "image_4": "shopify://shop_images/burgundy_5b92f470-eb98-4add-98f9-21fc4036bd95.png",
+            "image_4_position": 4,
+            "image_5": "shopify://shop_images/black_b129f700-bd3f-46a2-abeb-28fab092a784.png",
+            "image_5_position": 5,
+            "image_6": "shopify://shop_images/pink_8dd5aee2-5535-480c-b61f-253993341101.png",
+            "image_6_position": 6,
+            "image_7": "shopify://shop_images/green_063d3bee-4bf5-4ee0-91f9-808453355672.png",
+            "image_7_position": 7,
+            "image_8": "shopify://shop_images/yellow_bd7d7ed5-4f0a-45c3-a314-fb2b1be94993.png",
+            "image_8_position": 8,
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        },
+        "fabric_awaTiR": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "Stretch Velvet",
+            "custom_text": "<p><strong>Composition:</strong> 94% polyester, 6% elastane<br>\n<strong>Shrinkage:</strong> up to 2.4% in length, 2.2% in width</p>\n\n<p>Velvet adds a touch of luxury with its soft texture and subtle shine. Stretch velvet offers comfort, flexibility and a bold stage presence.</p>\n\n<p><strong>Care Instructions:</strong></p>\n<ul>\n  <li>Cold wash (max 30°C)</li>\n  <li>Do not bleach</li>\n  <li>Do not tumble dry</li>\n  <li>Iron inside out on low</li>\n  <li>Store on hangers to avoid crushing the pile</li>\n</ul>",
+            "text_alignment": "left",
+            "image_1": "shopify://shop_images/velvet_fuchsia.png",
+            "image_1_position": 1,
+            "image_2": "shopify://shop_images/velvet_black_sparkles.png",
+            "image_2_position": 2,
+            "image_3": "shopify://shop_images/velvet_dark_blue.png",
+            "image_3_position": 3,
+            "image_4": "shopify://shop_images/velvet_blue_sparkles.png",
+            "image_4_position": 4,
+            "image_5": "shopify://shop_images/velvet_burgundy.png",
+            "image_5_position": 5,
+            "image_6": "shopify://shop_images/velvet_red_sparkles.png",
+            "image_6_position": 6,
+            "image_7": "shopify://shop_images/velvet_grey.png",
+            "image_7_position": 7,
+            "image_8": "shopify://shop_images/velvet_green.png",
+            "image_8_position": 8,
+            "image_9": "shopify://shop_images/velvet_black.png",
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        },
+        "fabric_4UfhTF": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "Cotton Felpa",
+            "custom_text": "<p><strong>Composition:</strong> 80% cotton, 20% polyester<br>\n<strong>Shrinkage:</strong> up to 3% in length, 2.5% in width</p>\n\n<p>Felpa is a soft sweatshirt fabric that combines the comfort of cotton with the durability of polyester. Perfect for warm-ups, rehearsals and casual wear.</p>\n\n<p><strong>Care Instructions:</strong></p>\n<ul>\n  <li>Cold wash (max 30–40°C)</li>\n  <li>Do not bleach</li>\n  <li>Tumble dry on low or hang dry</li>\n  <li>Iron on medium</li>\n  <li>Wash inside out to preserve color</li>\n</ul>",
+            "text_alignment": "left",
+            "image_1": "shopify://shop_images/felpa_white.png",
+            "image_1_position": 1,
+            "image_2": "shopify://shop_images/felpa_black.png",
+            "image_2_position": 2,
+            "image_3": "shopify://shop_images/felpa_hearts_pink.jpg",
+            "image_3_position": 3,
+            "image_4": "shopify://shop_images/felpa_hearts_green.jpg",
+            "image_4_position": 4,
+            "image_5_position": 5,
+            "image_6_position": 6,
+            "image_7_position": 7,
+            "image_8_position": 8,
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        },
+        "fabric_EnYKrR": {
+          "type": "fabric",
+          "settings": {
+            "tab_title": "Cotton Jersey",
+            "custom_text": "<p><strong>Composition:</strong> 100% cotton<br>\n<strong>Shrinkage:</strong> up to 2% in length, 2.5% in width</p>\n\n<p>Lightweight and breathable, cotton jersey is ideal for men’s dance t-shirts. It offers softness, stretch and natural comfort.</p>\n\n<p><strong>Care Instructions:</strong></p>\n<ul>\n  <li>Cold wash (max 30–40°C)</li>\n  <li>Do not bleach</li>\n  <li>Do not tumble dry (air-dry recommended)</li>\n  <li>Iron on medium</li>\n  <li>Wash with similar colors</li>\n</ul>",
+            "text_alignment": "left",
+            "image_1": "shopify://shop_images/jersey_black.webp",
+            "image_1_position": 1,
+            "image_2": "shopify://shop_images/jersey_white.webp",
+            "image_2_position": 2,
+            "image_3_position": 3,
+            "image_4_position": 4,
+            "image_5_position": 5,
+            "image_6_position": 6,
+            "image_7_position": 7,
+            "image_8_position": 8,
+            "image_9_position": 9,
+            "image_10_position": 10,
+            "image_11_position": 11,
+            "image_12_position": 12,
+            "image_13_position": 13,
+            "image_14_position": 14,
+            "image_15_position": 15
+          }
+        }
+      },
+      "block_order": [
+        "fabric_Rxb49i",
+        "fabric_f87ndM",
+        "fabric_HUMi7X",
+        "fabric_awaTiR",
+        "fabric_4UfhTF",
+        "fabric_EnYKrR"
+      ],
+      "name": "Fabrics Tabs + Slider",
+      "settings": {
+        "title": "FABRICS WE USE",
+        "subtitle": "At Sensual Style Co. we carefully select fabrics that guarantee comfort, flexibility and durability – perfect for dancers who need freedom of movement without compromising on style. Each fabric is tested for quality and comes with specific care instructions to help your pieces last longer.",
+        "bg_color": "rgba(0,0,0,0)",
+        "header_bg": "rgba(0,0,0,0)",
+        "header_text_color": "#000000",
+        "title_size": 28,
+        "description_size": 16,
+        "tab_size": 14,
+        "tab_text_color": "#000000",
+        "active_tab_color": "#232323",
+        "block_text_size": 14,
+        "block_text_color": "#000000",
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 40,
+        "tablet_padding_top": 30,
+        "tablet_padding_bottom": 30,
+        "mobile_padding_top": 20,
+        "mobile_padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "fabriqs_page_binfJH"
+  ]
+}
